@@ -108,6 +108,8 @@ The application was tested against the following scenarios.
 ```text
 Grocery-Express/
 │
+├── screenshots/
+│
 ├── ge/
 │   ├── app/
 │   │   ├── migrations/
@@ -126,7 +128,8 @@ Grocery-Express/
 │   │
 │   └── manage.py
 │
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
 ## Payment Integration
