@@ -32,37 +32,38 @@ A Django-based multi-vendor grocery e-commerce web application that allows custo
 
 ### Home Page
 
-[Replace with home page screenshot]
+![Home Page](screenshots/home.png)
 
 ### Product Browsing
 
-[Replace with product categories screenshot]
+![Categories](screenshots/categories.png)
 
-[Replace with product details screenshot]
+![Product Details](screenshots/product-details.png)
 
 ### User Account
 
-[Replace with registration screenshot]
+![Registration](screenshots/registration.png)
 
-[Replace with profile screenshot]
+![Profile](screenshots/profile.png)
 
 ### Shopping Cart and Wishlist
 
-[Replace with cart screenshot]
+![Cart](screenshots/cart.png)
 
-[Replace with wishlist screenshot]
+![Wishlist](screenshots/wishlist.png)
 
 ### Checkout and Orders
 
-[Replace with checkout screenshot]
+![Checkout](screenshots/checkout1.png)
+![Checkout](screenshots/checkout2.png)
 
-[Replace with order history screenshot]
+![Orders](screenshots/orders.png)
 
 ## Database Design
 
 The following class diagram illustrates the main entities and their relationships in the application.
 
-[Replace with class diagram image]
+![Class Diagram](screenshots/class-diagram.png)
 
 ## Testing
 
