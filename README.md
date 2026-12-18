@@ -65,6 +65,29 @@ The following class diagram illustrates the main entities and their relationship
 
 ![Class Diagram](screenshots/class-diagram.png)
 
+## Databases
+
+The following screenshots show the database tables used in Grocery Express.
+
+### Users and Customers
+![Users](screenshots/db-users.png)
+
+![Customers](screenshots/db-customers.png)
+
+### Products
+![Products](screenshots/db-products.png)
+
+### Orders and Payments
+![Orders](screenshots/db-orders-placed.png)
+
+![Payments](screenshots/db-payments.png)
+
+### Wishlists
+![Wishlists](screenshots/db-wishlists.png)
+
+### Database Overview
+![Database Overview](screenshots/db.png)
+
 ## Testing
 
 The application was tested against the following scenarios.
